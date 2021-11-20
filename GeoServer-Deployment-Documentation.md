@@ -17,7 +17,7 @@ PROXY_BASE_URL should be derived from `HTTPS_PROXY_NAME` and `HTTPS_PROXY_PORT` 
 
 So the workaround is to manually set PROXY_BASE_URL in `geoserver/settings/web.xml` which will be mounted into the kartoza Docker container's `/settings` directory.
 
-Important environment variables (in the geoserver docker-compose.yml service definition and mostly generated from `deploy/prod.yml`):
+Important environment variables (declared in the generated geoserver `docker-compose.yml` service definition from [base.yml](https://github.com/openskope/skope-api/blob/3688f016c5429b1f3bd316ccbf4ec6723e0c1e12/deploy/base.yml#L7) and [prod.yml](https://github.com/openskope/skope-api/blob/3688f016c5429b1f3bd316ccbf4ec6723e0c1e12/deploy/prod.yml#L27)):
 
 ```
 CSRF_WHITELIST: set to whatever PROXY_BASE_URL is e.g., geoserver.openskope.org
